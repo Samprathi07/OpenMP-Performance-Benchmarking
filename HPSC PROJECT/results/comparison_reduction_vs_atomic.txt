@@ -1,0 +1,43 @@
+Comparison: OpenMP Reduction vs OpenMP Atomic
+N = 50,000,000 doubles
+
+REDUCTION RESULTS
+Threads | Parallel Time (s) | Speedup
+--------|-------------------|--------
+1       | 0.090097          | 0.90
+2       | 0.045140          | 1.99
+4       | 0.023473          | 2.02
+8       | 0.016548          | 3.99
+
+ATOMIC RESULTS
+Threads | Parallel Time (s) | Speedup
+--------|-------------------|--------
+2       | 0.323683          | 0.25
+4       | 0.908533          | 0.08
+8       | 12.123476         | 0.01
+
+Key takeaway:
+- Reduction scales well because threads keep private partial sums and combine at the end.
+- Atomic scales poorly because all threads contend on a single shared memory location.
+Comparison: OpenMP Reduction vs OpenMP Atomic
+N = 50,000,000 doubles
+
+REDUCTION RESULTS
+Threads | Parallel Time (s) | Speedup
+--------|-------------------|--------
+1       | 0.090097          | 0.90
+2       | 0.045140          | 1.99
+4       | 0.023473          | 2.02
+8       | 0.016548          | 3.99
+
+ATOMIC RESULTS
+Threads | Parallel Time (s) | Speedup
+--------|-------------------|--------
+2       | 0.323683          | 0.25
+4       | 0.908533          | 0.08
+8       | 12.123476         | 0.01
+
+Key takeaway:
+- Reduction scales well because threads keep private partial sums and combine at the end.
+- Atomic scales poorly because all threads contend on a single shared memory location.
+

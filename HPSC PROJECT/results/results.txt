@@ -1,0 +1,23 @@
+Hardware-Aware Gradient Aggregation (OpenMP reduction)
+N = 50,000,000 doubles
+
+Threads=1
+Serial time:   0.081045 s
+Parallel time: 0.090097 s
+Speedup:       0.90x
+
+Threads=2
+Serial time:   0.089688 s
+Parallel time: 0.045140 s
+Speedup:       1.99x
+
+Threads=4
+Serial time:   0.047484 s
+Parallel time: 0.023473 s
+Speedup:       2.02x
+
+Threads=8
+Serial time:   0.065953 s
+Parallel time: 0.016548 s
+Speedup:       3.99x
+
